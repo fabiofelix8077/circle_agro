@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Ficheiros temporários de teste e de verificação (fora do projeto, por segurança)
+*.tmp
+.tmp/
